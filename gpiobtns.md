@@ -2,7 +2,7 @@
 from machine import Pin
 
 ## MicroPython
-pin_btn_up    = 33
+`pin_btn_up    = 33
 pin_btn_left  =  2
 pin_btn_right = 34
 pin_btn_down  = 27
@@ -15,3 +15,4 @@ btn_left  = Pin(pin_btn_left,  Pin.IN, Pin.PULL_UP)
 btn_right = Pin(pin_btn_right, Pin.IN, Pin.PULL_UP)
 btn_down  = Pin(pin_btn_down,  Pin.IN, Pin.PULL_UP)
 btn_mid   = Pin(pin_btn_mid,   Pin.IN, Pin.PULL_UP)
+`
