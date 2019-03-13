@@ -3,6 +3,8 @@ Code samples, test code, commentary, etc is going to end up here on the wiki:
     * Wifi
     * Bluetooth
     * 4MB Flash
+* [LED - GPIO](gpioled)
+* [Buttons - GPIO](gpiobtns)
 * [BME280 / BME680 Support](bme280)
     * Temperature
     * Pressure
